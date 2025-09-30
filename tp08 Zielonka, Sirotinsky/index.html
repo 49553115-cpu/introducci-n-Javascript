@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+      <script src="ejercicios.js"></script>
+      <script src="utils.js"></script>
+
+      <h1>Introducción a Javascript</h1>
+
+      <div>
+        <br>
+        <h2>Ejercicio1</h2>
+        Nombre: <input type="text" id="nombre1">
+        fecha de nacimiento <input type="date" id="cumple1">
+        <input type="submit" onClick="ejercicio1()">
+        <p id="resultado1"></p>
+      </div>
+ <br>
+      <div>   
+        <h2>Ejercicio 2</h2>
+        <button onclick='listaFrutas()'>Mostrar lista de frutas</button>
+        <p id="frutas2"></p>
+        <p>Ingrese una fruta: <input type="text" id="nuevaFruta"></p>
+        <button onClick='buscarFrutas()'>Buscar fruta</button>
+        <p id="resultado2"></p>
+      </div>
+<br>    
+      <div>
+        <h2>Ejercicio 3</h2>
+        <p>Comparar 10 con ==</p>
+        <p id = "resultado31"></p>
+        <p>Comparar 10 con ===</p>
+        <p id = "resultado32"></p>
+        <button onClick = 'compararNumeros()'>Comparar números</button>
+        <p>B.El resultado de 10 === '10' compara valor y tipo de dato, el string y el número son distintos.</p>
+        <p>C. 10.6 es un dato de tipo number.</p>
+        <p>D. Es cierto, JavaScript hace conversiones automáticas con ==, lo que puede llevar a resultados raros.</p>
+      </div>
+ <br>
+      <div>  
+        <h2>Ejercicio 4</h2>
+
+        <p>Ingrese el nombre de la ciudad: <input type="text" id="ciudad4"></p>
+        <p>Ingrese la fecha de fundacion: <input type="date" id="fundacion4"></p>
+        <p>Ingrese la cantidad de poblacion: <input type ="number" id="poblacion4"></p>
+        <p>Ingrese la extension en km2: <input type="number" id="extension4"></p>
+        <button onClick="mostrarCiudad()">Crear ciudad</button>
+
+        <p id="resultado4"></p>
+      </div>
+ <br>
+      <div>
+        <h2>Ejercicio 5</h2>
+        <button onClick = "mostrarNumeros()">Mostrar números</button>
+        <p id="resultadoN"></p>
+        <p id="resultadoD"></p>
+      </div>
+ <br>
+      <div>
+        <h2>Ejercicio 6</h2>
+        <button onClick = "asteriscos()">Mostrar asterisco1</button>
+            <p id = "1"></p>
+            <p id = "2"></p>
+            <p id = "3"></p>
+            <p id = "4"></p>
+            <p id = "5"></p>
+             <button onclick = 'asteriscos2()'>Mostrar asteriso 2</button>
+            <p id = "10"></p>
+            <p id = "11"></p>
+            <p id = "12"></p>
+            <p id = "13"></p>
+            <p id = "14"></p>
+       </div>
+ <br>
+        <div>
+           <h2>Ejercicio 7:</h2>
+          <p>Lista de nombres:</p>
+          <input type="text" id="nombres">
+          <br>
+          <input type="submit" onclick="ejercicio7()" value="Mostrar nombres con A">
+          <div id="resultadoSiete"></div>
+        </div>
+ <br>
+         <div class = "Reemplazar Palabras">
+            <h2>Ej.8</h2>
+            <p>Ingrese una oración: <input type = "text" id = "oracion8"></p>
+            <p>Ingrese una palabra para reemplazar: <input type = "text" id = "8palabra1"></p>
+            <p>Ingrese la nueva palabra: <input type = "text" id = "8palabra2"></p>
+            <button onclick='ejercicio8()'>Reemplazar</button>
+            <p id = "resultado8"></p>
+        </div>
+ <br>
+        <div class = "cortar ">
+            <h2>Ej.9</h2>
+            <p>Ingrese una cadena de texto:</p>
+            <input type="text" id="texto">
+            <p>Ingrese un número:</p>
+            <input type="number" id="numero"><br><br>
+            <button onclick="cortarTexto()">Cortar</button>
+            <p id="resultado"></p>
+        </div>
+ <br>
+        <div class="String con Separador">
+            <h2>Ej.10</h2>
+            <p>Ingrese una lista de elementos separados por coma:</p>
+            <input type="text" id="lista">
+
+            <button onclick="separarLista()">Mostrar con separador</button>
+
+            <p id="resultado10"></p>
+        </div>
+ <br>
+        <div class="Ej.11">
+            <h2>Ej.11</h2>
+            <p>Ingrese una lista de objetos y su precio como (nombre:total), separados por coma</p>
+            <input type="text" id="objetos11">
+            <button onclick="ejercicio11()">Calcular el total</button>
+            <p id="resultado11"></p>
+        </div>
+
+</body>
+</html>
